@@ -1,0 +1,62 @@
+name: Transpolitics Bot
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transpolitics
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TARGET_CHANNEL: ${{ vars.TARGET_CHANNEL }}
+          CHANNELS: ${{ vars.CHANNELS }}
+          SKIP_EXISTING: ${{ vars.SKIP_EXISTING }}
+        run: python run_once.py
+
+      - name: Save state
+        if: always()
+        run: |
+          set -e
+          git config user.name "transpolitics-bot"
+          git config user.email "bot@transpolitics.local"
+          git fetch origin "${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+          if ! git diff --quiet HEAD "refs/remotes/origin/${GITHUB_REF_NAME}" -- processed.json; then
+            echo "ERROR: processed.json changed remotely; manual review is needed."
+            exit 1
+          fi
+          git add processed.json
+          if git diff --cached --quiet; then
+            echo "No state changes to save."
+            exit 0
+          fi
+          git commit -m "chore: update processed posts"
+          git rebase "refs/remotes/origin/${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
