@@ -36,6 +36,7 @@
   "IVDPandora/2869",
   "IVDPandora/2870",
   "IVDPandora/2871",
+  "IVDPandora/2872",
   "LiveUAMap/12827",
   "LiveUAMap/12828",
   "LiveUAMap/12829",
@@ -181,6 +182,8 @@
   "entre_guerras/115853",
   "entre_guerras/115854",
   "entre_guerras/115855",
+  "entre_guerras/115856",
+  "entre_guerras/115857",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -402,6 +405,8 @@
   "thecradlemedia/72574",
   "thecradlemedia/72575",
   "thecradlemedia/72576",
+  "thecradlemedia/72578",
+  "thecradlemedia/72579",
   "uncut_news/95338",
   "uncut_news/95339",
   "uncut_news/95340",
@@ -437,6 +442,7 @@
   "uncut_news/95370",
   "uncut_news/95371",
   "uncut_news/95372",
-  "uncut_news/95373"
+  "uncut_news/95373",
+  "uncut_news/95374"
  ]
 }
