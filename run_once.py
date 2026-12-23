@@ -233,6 +233,16 @@ def call_translation_provider(provider, text):
 def translate_text(text):
     if not text.strip():
         return ""
+
+    # اگر متن فقط از یک یا چند لینک تشکیل شده، نیازی به ترجمه ندارد.
+    if re.fullmatch(
+        r'(?:https?://[^\s]+)(?:\s+https?://[^\s]+)*',
+        text.strip(),
+        flags=re.IGNORECASE,
+    ):
+        print("URL-only post: no translation needed")
+        return text.strip()
+
     providers = []
     if GEMINI_API_KEY:
         providers.append("Gemini")
