@@ -101,6 +101,8 @@
   "LiveUAMap/12880",
   "LiveUAMap/12881",
   "LiveUAMap/12882",
+  "LiveUAMap/12883",
+  "LiveUAMap/12884",
   "OSINTUpdates/5911",
   "OSINTUpdates/5912",
   "OSINTUpdates/5913",
@@ -354,6 +356,7 @@
   "entre_guerras/115983",
   "entre_guerras/115984",
   "entre_guerras/115985",
+  "entre_guerras/115986",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -743,6 +746,7 @@
   "tabzlive/113503",
   "tabzlive/113504",
   "tabzlive/113505",
+  "tabzlive/113506",
   "thecradlemedia/72514",
   "thecradlemedia/72515",
   "thecradlemedia/72516",
@@ -964,6 +968,9 @@
   "thecradlemedia/72844",
   "thecradlemedia/72845",
   "thecradlemedia/72846",
+  "thecradlemedia/72847",
+  "thecradlemedia/72848",
+  "thecradlemedia/72849",
   "uncut_news/95338",
   "uncut_news/95339",
   "uncut_news/95340",
@@ -1104,6 +1111,7 @@
   "uncut_news/95520",
   "uncut_news/95521",
   "uncut_news/95522",
-  "uncut_news/95523"
+  "uncut_news/95523",
+  "uncut_news/95524"
  ]
 }
