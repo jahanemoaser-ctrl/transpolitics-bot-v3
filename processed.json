@@ -180,6 +180,7 @@
   "OSINTdefender/21009",
   "OSINTdefender/21010",
   "OSINTdefender/21011",
+  "OSINTdefender/21012",
   "PSIR_current/2025",
   "PSIR_current/2026",
   "PSIR_current/2027",
@@ -386,6 +387,8 @@
   "entre_guerras/116002",
   "entre_guerras/116003",
   "entre_guerras/116004",
+  "entre_guerras/116005",
+  "entre_guerras/116006",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -549,6 +552,8 @@
   "giorgiobianchiphotojournalist/50076",
   "giorgiobianchiphotojournalist/50077",
   "giorgiobianchiphotojournalist/50078",
+  "giorgiobianchiphotojournalist/50079",
+  "giorgiobianchiphotojournalist/50080",
   "orftg/18213",
   "orftg/18214",
   "orftg/18215",
@@ -585,6 +590,7 @@
   "orftg/18261",
   "orftg/18264",
   "orftg/18265",
+  "orftg/18266",
   "tabzlive/113237",
   "tabzlive/113238",
   "tabzlive/113239",
@@ -1201,6 +1207,7 @@
   "uncut_news/95534",
   "uncut_news/95535",
   "uncut_news/95536",
-  "uncut_news/95537"
+  "uncut_news/95537",
+  "uncut_news/95538"
  ]
 }
