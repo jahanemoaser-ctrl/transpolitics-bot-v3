@@ -529,6 +529,9 @@
   "entre_guerras/116090",
   "entre_guerras/116091",
   "entre_guerras/116095",
+  "entre_guerras/116096",
+  "entre_guerras/116097",
+  "entre_guerras/116098",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -587,6 +590,7 @@
   "geo_grandmasters/17555",
   "geo_grandmasters/17556",
   "geo_grandmasters/17557",
+  "geo_grandmasters/17558",
   "giorgiobianchiphotojournalist/49953",
   "giorgiobianchiphotojournalist/49954",
   "giorgiobianchiphotojournalist/49957",
@@ -738,6 +742,7 @@
   "giorgiobianchiphotojournalist/50110",
   "giorgiobianchiphotojournalist/50111",
   "giorgiobianchiphotojournalist/50112",
+  "giorgiobianchiphotojournalist/50113",
   "orftg/18213",
   "orftg/18214",
   "orftg/18215",
@@ -1424,6 +1429,10 @@
   "thecradlemedia/72953",
   "thecradlemedia/72954",
   "thecradlemedia/72955",
+  "thecradlemedia/72956",
+  "thecradlemedia/72958",
+  "thecradlemedia/72959",
+  "thecradlemedia/72960",
   "uncut_news/95338",
   "uncut_news/95339",
   "uncut_news/95340",
@@ -1633,6 +1642,8 @@
   "uncut_news/95589",
   "uncut_news/95590",
   "uncut_news/95591",
-  "uncut_news/95592"
+  "uncut_news/95592",
+  "uncut_news/95593",
+  "uncut_news/95594"
  ]
 }
