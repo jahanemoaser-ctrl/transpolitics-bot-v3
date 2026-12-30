@@ -581,6 +581,7 @@
   "entre_guerras/116126",
   "entre_guerras/116128",
   "entre_guerras/116129",
+  "entre_guerras/116130",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -809,6 +810,12 @@
   "giorgiobianchiphotojournalist/50120",
   "giorgiobianchiphotojournalist/50121",
   "giorgiobianchiphotojournalist/50122",
+  "giorgiobianchiphotojournalist/50123",
+  "giorgiobianchiphotojournalist/50125",
+  "giorgiobianchiphotojournalist/50126",
+  "giorgiobianchiphotojournalist/50127",
+  "giorgiobianchiphotojournalist/50128",
+  "giorgiobianchiphotojournalist/50129",
   "orftg/18213",
   "orftg/18214",
   "orftg/18215",
@@ -1795,6 +1802,10 @@
   "uncut_news/95617",
   "uncut_news/95618",
   "uncut_news/95619",
-  "uncut_news/95620"
+  "uncut_news/95620",
+  "uncut_news/95621",
+  "uncut_news/95622",
+  "uncut_news/95623",
+  "uncut_news/95624"
  ]
 }
