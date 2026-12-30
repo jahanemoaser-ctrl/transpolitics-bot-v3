@@ -564,6 +564,8 @@
   "entre_guerras/116113",
   "entre_guerras/116114",
   "entre_guerras/116115",
+  "entre_guerras/116116",
+  "entre_guerras/116117",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -829,6 +831,7 @@
   "orftg/18273",
   "orftg/18274",
   "orftg/18275",
+  "orftg/18276",
   "tabzlive/113237",
   "tabzlive/113238",
   "tabzlive/113239",
@@ -1738,6 +1741,8 @@
   "uncut_news/95605",
   "uncut_news/95606",
   "uncut_news/95607",
-  "uncut_news/95608"
+  "uncut_news/95608",
+  "uncut_news/95609",
+  "uncut_news/95610"
  ]
 }
