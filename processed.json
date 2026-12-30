@@ -183,6 +183,9 @@
   "LiveUAMap/12958",
   "LiveUAMap/12959",
   "LiveUAMap/12960",
+  "LiveUAMap/12961",
+  "LiveUAMap/12962",
+  "LiveUAMap/12963",
   "OSINTUpdates/5911",
   "OSINTUpdates/5912",
   "OSINTUpdates/5913",
@@ -574,6 +577,7 @@
   "entre_guerras/116122",
   "entre_guerras/116123",
   "entre_guerras/116124",
+  "entre_guerras/116125",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -639,6 +643,8 @@
   "geo_grandmasters/17562",
   "geo_grandmasters/17563",
   "geo_grandmasters/17564",
+  "geo_grandmasters/17565",
+  "geo_grandmasters/17566",
   "giorgiobianchiphotojournalist/49953",
   "giorgiobianchiphotojournalist/49954",
   "giorgiobianchiphotojournalist/49957",
@@ -1783,6 +1789,8 @@
   "uncut_news/95615",
   "uncut_news/95616",
   "uncut_news/95617",
-  "uncut_news/95618"
+  "uncut_news/95618",
+  "uncut_news/95619",
+  "uncut_news/95620"
  ]
 }
