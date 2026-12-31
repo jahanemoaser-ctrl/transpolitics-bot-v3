@@ -611,6 +611,7 @@
   "entre_guerras/116151",
   "entre_guerras/116152",
   "entre_guerras/116153",
+  "entre_guerras/116154",
   "geo_grandmasters/17497",
   "geo_grandmasters/17498",
   "geo_grandmasters/17499",
@@ -1648,6 +1649,9 @@
   "thecradlemedia/73021",
   "thecradlemedia/73022",
   "thecradlemedia/73023",
+  "thecradlemedia/73024",
+  "thecradlemedia/73025",
+  "thecradlemedia/73026",
   "uncut_news/95338",
   "uncut_news/95339",
   "uncut_news/95340",
@@ -1899,6 +1903,8 @@
   "uncut_news/95631",
   "uncut_news/95632",
   "uncut_news/95633",
-  "uncut_news/95634"
+  "uncut_news/95634",
+  "uncut_news/95635",
+  "uncut_news/95636"
  ]
 }
