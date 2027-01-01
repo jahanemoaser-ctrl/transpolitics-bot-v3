@@ -194,6 +194,7 @@
   "LiveUAMap/12967",
   "LiveUAMap/12968",
   "LiveUAMap/12969",
+  "LiveUAMap/12970",
   "OSINTUpdates/5911",
   "OSINTUpdates/5912",
   "OSINTUpdates/5913",
@@ -894,6 +895,9 @@
   "giorgiobianchiphotojournalist/50139",
   "giorgiobianchiphotojournalist/50140",
   "giorgiobianchiphotojournalist/50141",
+  "giorgiobianchiphotojournalist/50142",
+  "giorgiobianchiphotojournalist/50143",
+  "giorgiobianchiphotojournalist/50144",
   "orftg/18213",
   "orftg/18214",
   "orftg/18215",
@@ -1758,6 +1762,11 @@
   "thecradlemedia/73048",
   "thecradlemedia/73049",
   "thecradlemedia/73053",
+  "thecradlemedia/73054",
+  "thecradlemedia/73055",
+  "thecradlemedia/73056",
+  "thecradlemedia/73057",
+  "thecradlemedia/73058",
   "uncut_news/95338",
   "uncut_news/95339",
   "uncut_news/95340",
@@ -2036,6 +2045,8 @@
   "uncut_news/95658",
   "uncut_news/95659",
   "uncut_news/95660",
-  "uncut_news/95661"
+  "uncut_news/95661",
+  "uncut_news/95662",
+  "uncut_news/95663"
  ]
 }
